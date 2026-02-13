@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Will You Be My Valentine?</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+<body>
+    <div id="app">
+        <!-- Background Music -->
+        <audio id="bg-music" loop>
+            <source src="assets/music.mp3" type="audio/mpeg">
+        </audio>
+        
+        <!-- Act 1: Cinematic Entry -->
+        <section id="act-1" class="scene active">
+            <div class="content-wrapper">
+                <div class="fade-text" id="opening-text-1">Mamma😍😍....</div>
+                <div class="fade-text" id="opening-text-2">I made this just for you🥹🥹</div>
+                <button id="start-story" class="glow-button hidden">Click Me Hun😘</button>
+            </div>
+            <div id="particles-js" class="background-overlay"></div>
+        </section>
+
+        <!-- Act 2: Memory Timeline -->
+        <section id="act-2" class="scene hidden">
+            <div class="timeline">
+                <div class="memory-scene" data-scene="1">
+                    <div class="polaroid">
+                        <img src="assets/memory1.jpg" alt="Our Memory" class="polaroid-image">
+                        <p class="caption">Babe your just the best thing that happened in my life ....your an angel in humanform 🥹🥹🥹🥹 </p>
+                    </div>
+                </div>
+                <div class="memory-scene" data-scene="2">
+                    <div class="typewriter-container">
+                        <p id="typewriter-text">You were my Mamma😍😍......I appreciate for walking this journery with me you've made it easy</p>
+                    </div>
+                </div>
+                <div class="memory-scene" data-scene="3">
+                    <p class="emotional-text">You don't even know how much you changed me... i don't know how to repay but ... Thank you🥹🥹</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Act 3: Playful Interaction (The Love Catcher) -->
+        <section id="act-3" class="scene hidden">
+            <div class="game-container">
+                <div class="game-header">
+                    <h2 class="game-title">Catch some love for Lil Elijah🤭🤭🤭🤭</h2>
+                    <div class="score-board">Love Meter: <span id="score">0</span>%</div>
+                </div>
+                <div id="game-canvas" class="game-area">
+                    <div id="player" class="player-basket">🧺</div>
+                </div>
+                <div id="game-instruction" class="game-hint">Move your mouse/finger to catch the falling hearts!</div>
+            </div>
+        </section>
+
+        <!-- Act 4: Flower Animation -->
+        <section id="act-4" class="scene hidden">
+            <div class="flower-garden" id="flower-container"></div>
+            <div class="transition-text">NAKUPENDA SANAAAAAAAAAAA🤩🤩🤩🤩</div>
+            <button id="give-flowers" class="action-button">Yeeeeeeeeeiiiiii shika Flowers💐</button>
+        </section>
+
+        <!-- Act 5: The Dramatic Proposal -->
+        <section id="act-5" class="scene hidden">
+            <div class="darkness-overlay"></div>
+            <div class="proposal-content">
+                <div id="heartbeat-container" class="heartbeat">❤️</div>
+                <h1 class="proposal-text">Will You Be My Valentine, <span class="highlight">Tracey</span>?</h1>
+                <div class="button-group">
+                    <button id="yes-btn" class="choice-btn">Yes ❤️</button>
+                    <button id="no-btn" class="choice-btn">No 😏</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Final Scene -->
+        <section id="final-scene" class="scene hidden">
+            <div class="celebration-content">
+                <h2 class="final-text">You just made me the happiest man alive🥳🥳</h2>
+                <h1 class="valentines-day">Happy Valentine’s Day,Mamma❤️</h1>
+                <div class="secret-section">
+                    <p>Unlock our secret message:</p>
+                    <input type="text" id="secret-input" placeholder="Type the name I  usually call you...">
+                    <button id="unlock-btn">Unlock</button>
+                    <div id="hidden-message" class="hidden">
+                        "NAKUKUNDA"
+                    </div>
+                </div>
+                <button id="replay-btn" class="small-btn">Replay Story</button>
+            </div>
+        </section>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
